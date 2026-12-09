@@ -1,5 +1,7 @@
 # FuteBot
 
+Apoie o projeto no Ko-fi: https://ko-fi.com/otimitare
+
 FuteBot e um bot de analise de futebol orientado por dados, com pipeline automatizado para selecao pre-live, revisao contextual perto do horario da partida, monitoramento live e manutencao continua dos modelos.
 
 O projeto combina:
